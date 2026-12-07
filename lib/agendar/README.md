@@ -1,0 +1,10 @@
+# Agendamento v2 · revisão
+- Rota isolada: /agendar. Nenhuma mudança no botão do site ou nas outras páginas.
+- Preview sem banco: simulação no navegador, sem Google, e-mail ou dados reais.
+- Preview com Upstash Redis: reservas fictícias compartilhadas, exigindo e-mail .test. O script Redis verifica sobreposição e trava o intervalo em uma única operação; não guarda nome nem e-mail.
+- Ensaio Google: ative BOOKING_MODE=google-sandbox apenas em Preview, com Vercel Authentication ativa. Configure UPSTASH_REDIS_REST_URL, UPSTASH_REDIS_REST_TOKEN e BOOKING_NAMESPACE (identificador aleatório de 8–64 caracteres); GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET, GOOGLE_REFRESH_TOKEN, GOOGLE_TEST_CALENDAR_ID (somente calendário secundário), GOOGLE_TEST_EMAIL (endereço autorizado), TEST_PRESENCIAL_LOCATION (fictício) e BOOKING_PREVIEW_HOST (somente host, sem https). Configure segredos no painel; não os coloque no Git. Mantenha o modo fechado se faltar qualquer item.
+- No OAuth Google, comece pelos escopos calendar.events.freebusy e calendar.events.owned para um calendário secundário de propriedade da conta de teste. O Google deve aceitar Google Meet nesse calendário. O Google envia convite ao único e-mail permitido. O sucesso real do Meet e a entrega do e-mail precisam ser verificados no ensaio; a criação da conferência pode ser assíncrona.
+- Para validar: tente duas reservas para o mesmo horário nas duas modalidades; só uma deve ser aceita. Em demo compartilhada, cancele pelo botão e confirme que o horário reaparece em ambas. No ensaio real, remova o compromisso só pelo calendário de teste.
+- Os horários entregues nesta branch são exemplos, no fuso de Castanhal, com 50 minutos. Antes da abertura, alinhe as faixas reais e os intervalos manuais de troca (20 min on-line → presencial, 15 min presencial → on-line), faça o ensaio autorizado e planeje a convivência com o link direto do Google. A trava atômica cobre os envios desta página; alterações externas no Google ou pelo link direto não usam essa trava.
+- Produção deliberadamente fechada nesta entrega. A integração real de produção, incluindo o cancelamento, não foi ativada.
+
