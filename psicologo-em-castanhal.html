@@ -71,59 +71,70 @@
   <link rel="stylesheet" href="/assets/fonts/fonts.css">
   <link rel="stylesheet" href="/assets/v2.css">
 </head>
-<body class="publication-page">
+<body class="castanhal-page">
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
   <header class="site-header home-header">
-    <div class="container nav">
-      <a class="brand brand-text" href="/" aria-label="Hugo Oliveira, psicólogo — início">
-        <img src="/assets/logo-mark.webp" alt="" width="256" height="256">
-        <span><strong>Hugo Oliveira</strong><small>PSICÓLOGO</small></span>
-      </a>
-      <a class="publication-home" href="/">Página inicial</a>
-    </div>
-  </header>
-  <main class="container publication-main" id="conteudo">
-    <h1>Psicólogo em Castanhal – PA</h1>
-    <p class="publication-byline">Hugo Oliveira · Psicólogo · CRP 02/26602</p>
-    <p>Sou Hugo Oliveira e realizo atendimento psicológico presencial em Castanhal – PA e online para todo o Brasil. Se você está pensando em iniciar a terapia, veja como são as sessões e como entrar em contato.</p>
-
-    <section class="publication-entry" aria-labelledby="como-funciona">
-      <h2 id="como-funciona">Como funciona o atendimento</h2>
-      <p><strong>Primeira sessão.</strong> Conversamos sobre o que levou você a procurar terapia e sobre o que está acontecendo neste momento. Você pode começar pelo que vier à mente.</p>
+  <div class="container nav">
+    <a class="brand brand-text" href="/" aria-label="Hugo Oliveira, psicólogo — início">
+      <img src="/assets/logo-mark.webp" alt="" width="256" height="256">
+      <span><strong>Hugo Oliveira</strong><small>PSICÓLOGO</small></span>
+    </a>
+    <button class="menu-toggle" type="button" data-menu aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal">☰</button>
+    <nav class="nav-links" id="menu-principal" data-nav aria-label="Navegação principal">
+      <a href="/">Início</a><a href="#como-funciona">Atendimento</a><a href="#sobre">Forma de trabalho</a><a href="#atuacao">Áreas de atuação</a><a href="/publicacoes">Publicações</a><a href="#contato">Contato</a>
+    </nav>
+  </div>
+</header>
+  <main id="conteudo">
+    <section class="hero" id="inicio" aria-labelledby="titulo-principal">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1 id="titulo-principal">Psicólogo em Castanhal – PA</h1>
+          <p>Hugo Oliveira · Psicólogo · CRP 02/26602</p>
+          <p>Sou Hugo Oliveira e realizo atendimento psicológico presencial em Castanhal – PA e online para todo o Brasil. Se você está pensando em iniciar a terapia, veja como são as sessões e como entrar em contato.</p>
+          <div class="hero-actions"><button class="btn btn-primary" type="button" data-book>Agendar consulta</button><a class="btn btn-outline" href="https://wa.me/5581987918645" target="_blank" rel="noopener noreferrer"><img src="/assets/whatsapp.svg" alt="" width="16" height="16">WhatsApp</a><a class="hero-instagram" href="https://www.instagram.com/hugoliveirapsi/" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Hugo Oliveira"><img src="/assets/instagram.svg" alt="" width="15" height="15">@hugoliveirapsi</a></div>
+        </div>
+        <div class="hero-visual"><picture><source media="(min-width: 1120px)" srcset="/assets/consultorio-panorama.webp" width="2243" height="701"><img class="hero-photo hero-office" src="/assets/consultorio-real.webp" alt="Sofá e luminária no consultório de psicologia" width="1152" height="1536" fetchpriority="high" decoding="async"></picture></div>
+      </div>
+    </section>
+    <section class="section why castanhal-atendimento" id="como-funciona" aria-labelledby="titulo-atendimento">
+      <div class="container why-inner">
+        <div class="section-title"><h2 id="titulo-atendimento">Como funciona o atendimento</h2></div>
+        <p><strong>Primeira sessão.</strong> Conversamos sobre o que levou você a procurar terapia e sobre o que está acontecendo neste momento. Você pode começar pelo que vier à mente.</p>
       <p><strong>Acompanhamento.</strong> Nas sessões seguintes, retomamos questões que aparecem na conversa e combinamos a frequência dos encontros.</p>
       <p><strong>Atendimento online.</strong> As sessões podem acontecer por videochamada, em horário combinado. Para participar, procure um lugar reservado, com conexão estável, onde você possa falar com tranquilidade.</p>
+      </div>
     </section>
-
-    <section class="publication-entry" aria-labelledby="forma-de-trabalho">
-      <h2 id="forma-de-trabalho">Forma de trabalho</h2>
-      <p>Meu trabalho é orientado pela Psicanálise e pela associação livre. A proposta é falar do que vier à mente, mesmo que pareça fora de ordem ou sem relação com o assunto. A fala orienta a escuta das lembranças, contradições e situações que voltam ao longo das sessões.</p>
+    <section class="section info" id="sobre" aria-labelledby="forma-de-trabalho">
+      <div class="container info-grid">
+        <div class="about-photo"><img class="about-image" src="/assets/sobre-hugo.webp" alt="Hugo Oliveira, psicólogo" width="940" height="1175" loading="lazy" decoding="async"></div>
+        <div class="about-copy">
+          <div class="eyebrow about-label">Sobre Hugo Oliveira</div>
+          <h2 id="forma-de-trabalho">Forma de trabalho</h2>
+          <p>Meu trabalho é orientado pela Psicanálise e pela associação livre. A proposta é falar do que vier à mente, mesmo que pareça fora de ordem ou sem relação com o assunto. A fala orienta a escuta das lembranças, contradições e situações que voltam ao longo das sessões.</p>
+        </div>
+      </div>
     </section>
-
-    <section class="publication-entry" aria-labelledby="areas">
-      <h2 id="areas">Áreas de atuação</h2>
-      <ul>
-        <li><strong>Neurodivergências:</strong> questões que aparecem na rotina, na escola, no trabalho ou nas relações, em diferentes fases da vida.</li>
-        <li><strong>Sofrimento emocional:</strong> experiências como angústia, tristeza persistente, oscilações de humor ou sensação de vazio.</li>
-        <li><strong>Vínculos, perdas e relações:</strong> conflitos familiares e afetivos, separações, luto e situações que se repetem nas relações.</li>
-      </ul>
+    <section class="section areas" id="atuacao" aria-labelledby="areas">
+      <div class="container">
+        <div class="section-title"><h2 id="areas">Áreas de atuação</h2></div>
+        <div class="area-topics">
+          <article class="area-topic"><h3>Neurodivergências</h3><div class="area-topic-copy"><p>Questões que aparecem na rotina, na escola, no trabalho ou nas relações, em diferentes fases da vida.</p></div></article>
+      <article class="area-topic"><h3>Sofrimento emocional</h3><div class="area-topic-copy"><p>Experiências como angústia, tristeza persistente, oscilações de humor ou sensação de vazio.</p></div></article>
+      <article class="area-topic"><h3>Vínculos, perdas e relações</h3><div class="area-topic-copy"><p>Conflitos familiares e afetivos, separações, luto e situações que se repetem nas relações.</p></div></article>
+        </div>
+      </div>
     </section>
-
-    <section class="publication-entry" aria-labelledby="localizacao">
-      <h2 id="localizacao">Localização</h2>
-      <p>As sessões presenciais acontecem em <strong>Castanhal – PA</strong>.</p>
+    <section class="section why" id="localizacao" aria-labelledby="titulo-localizacao">
+      <div class="container why-inner">
+        <div class="section-title"><h2 id="titulo-localizacao">Localização</h2></div>
+        <p>As sessões presenciais acontecem em <strong>Castanhal – PA</strong>.</p>
+        <p>Atendimento online para todo o Brasil.</p>
+      </div>
     </section>
-
-    <section class="publication-cta" aria-label="Agendamento e contato">
-      <a class="btn btn-primary" href="https://calendar.app.google/Kig3jaQkufHSZWHf6">Agendar consulta</a>
-      <a class="btn btn-outline" href="https://wa.me/5581987918645">WhatsApp</a>
-    </section>
+    <section class="final-cta" aria-labelledby="titulo-cta-final"><div class="final-cta-inner"><h2 id="titulo-cta-final">Se fizer sentido para você começar, os horários estão aqui.</h2><div class="final-cta-actions"><button class="btn btn-primary" type="button" data-book>Agendar consulta</button><a class="btn btn-outline" href="https://wa.me/5581987918645" target="_blank" rel="noopener noreferrer">WhatsApp</a></div></div></section>
   </main>
-  <footer class="footer publication-footer">
-    <div class="container">
-      <a href="/#sobre">Sobre Hugo Oliveira</a>
-      <a href="/#contato">Contato</a>
-      <a href="/politica-de-privacidade.html">Política de Privacidade</a>
-    </div>
-  </footer>
+  <footer class="footer" id="contato"><div class="container"><div class="footer-grid"><div class="footer-logo"><div class="footer-brand"><img src="/assets/logo-mark.webp" alt="" width="256" height="256" loading="lazy"><span><strong>Hugo Oliveira</strong><small>PSICÓLOGO</small></span></div><p>Jhonatas Hugo de Oliveira Lopes<br>Psicólogo · CRP 02/26602<br>Pós-graduado em Neuropsicologia</p></div><div><h2>Atendimento</h2><p>Atendimento psicológico presencial em Castanhal – PA e online para todo o Brasil.</p><p><a href="/">Conheça Hugo Oliveira</a></p></div><div><h2>Contato</h2><p><a href="https://wa.me/5581987918645" target="_blank" rel="noopener noreferrer">WhatsApp: (81) 98791-8645</a></p><p><a href="https://www.instagram.com/hugoliveirapsi/" target="_blank" rel="noopener noreferrer">Instagram</a></p><p><a href="mailto:hugoliveirapsi@gmail.com">hugoliveirapsi@gmail.com</a></p><p><a href="https://www.google.com/search?q=Hugo+Oliveira+-+Psic%C3%B3logo+especialista+em+Neuropsicologia" target="_blank" rel="noopener noreferrer">Perfil no Google</a></p><p><a href="/politica-de-privacidade.html">Política de Privacidade</a></p></div><div><h2>Agendamento</h2><p>Consulte os horários disponíveis diretamente pelo Google Agenda.</p><button class="btn footer-booking" type="button" data-book>Agendar</button></div></div><div class="footer-bottom">© 2026 Jhonatas Hugo de Oliveira Lopes · Psicólogo · CRP 02/26602 · <a href="/politica-de-privacidade.html">Privacidade</a></div></div></footer>
+  <script src="/assets/v2.js" defer></script>
 </body>
 </html>

@@ -429,3 +429,15 @@ main > .final-cta h2 {
   .section-entered.from-left { --enter-x: -10px; }
   .section-entered.from-right { --enter-x: 10px; }
 }
+
+/* Mantém a navegação da página local compacta. */
+@media (min-width: 821px) {
+  .castanhal-page .nav-links { gap: clamp(10px, 1.2vw, 20px); }
+  .castanhal-page .home-header .nav-links a:first-child { border-bottom: 0; }
+}
+.castanhal-page .castanhal-atendimento .why-inner { text-align: left; }
+.castanhal-page .castanhal-atendimento .section-title { text-align: center; }
+.castanhal-page .about-photo { min-height: 260px; }
+@media (max-width: 820px) {
+  .castanhal-page .about-photo { min-height: 175px; }
+}
